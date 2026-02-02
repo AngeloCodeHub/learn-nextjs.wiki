@@ -1,3 +1,5 @@
 # Welcome to the learn-nextjs wiki!
 
-- [[sub-1.md]]
+- [sub-1.md]
+
+
